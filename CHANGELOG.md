@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Update the package description.
+
 ## 0.1.1
 
 - Run tests on pushes with GitHub Actions.

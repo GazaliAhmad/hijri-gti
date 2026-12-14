@@ -1,0 +1,33 @@
+{
+  "name": "hijri-gti",
+  "version": "0.1.0",
+  "description": "Dependency-free tabular Hijri date and Unix-millisecond conversions for GTI.",
+  "type": "module",
+  "exports": "./src/index.js",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+"keywords": [
+    "gti",
+    "hijri",
+    "hijri-calendar",
+    "islamic",
+    "islamic-calendar",
+    "islamic-civil",
+    "tabular",
+    "calendar",
+    "time",
+    "date",
+    "timestamp",
+    "unix",
+    "epoch",
+    "converter",
+    "deterministic",
+    "zero-dependency",
+    "esm"
+  ],
+  "license": "MIT"
+}

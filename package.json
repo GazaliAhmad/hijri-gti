@@ -1,8 +1,12 @@
 {
   "name": "hijri-gti",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Dependency-free tabular Hijri date and Unix-millisecond conversions for GTI.",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GazaliAhmad/hijri-gti.git"
+  },
   "exports": "./src/index.js",
   "files": [
     "src"

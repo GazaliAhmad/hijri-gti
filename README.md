@@ -56,8 +56,8 @@ Run the test suite with Node.js:
 npm test
 ```
 
-Tests check every supported date at the GTI day boundary, selected millisecond instants, leap years, and invalid inputs.
+Tests check every supported date at the GTI day boundary, selected millisecond instants, leap years, and invalid inputs. GitHub Actions also runs the tests on each push.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). For release history, see [CHANGELOG](CHANGELOG.md).

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3
+
+- Publish package version 0.1.3.
+- Clarify the fixed UTC+06:00 GTI offset and its distinction from Dhaka and Makkah time.
+
 ## 0.1.2
 
 - Update the package description.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4
+
+- Set the npm package homepage to the live Global Time — Islamic PWA.
+
 ## 0.1.3
 
 - Publish package version 0.1.3.

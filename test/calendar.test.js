@@ -33,6 +33,21 @@ test('published vectors and millisecond rollovers map to the specified GTI coord
   }
 });
 
+test('fromUnixMs returns the stable date shape without a weekday field', () => {
+  const result = fromUnixMs(GTI_EPOCH_MS);
+  assert.deepEqual(Object.keys(result), [
+    'year',
+    'month',
+    'day',
+    'hour',
+    'minute',
+    'second',
+    'millisecond',
+    'dayIndex',
+    'formatted',
+  ]);
+});
+
 test('every supported year and month boundary matches the 30-year cycle', () => {
   const leapPositions = new Set([2, 5, 7, 10, 13, 16, 18, 21, 24, 26, 29]);
   let timestamp = -42521608800000;

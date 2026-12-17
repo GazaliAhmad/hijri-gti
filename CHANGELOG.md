@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.0
+
+- Stabilize the API: five functions, six constants, and the `GTIDateTime` type, with no weekday field.
+- Add TypeScript declarations and expose them through package exports.
+- Mark the package as side-effect-free for tree-shaking.
+- Clarify that `1448-01-01` is a fixed calculation reference, not a shifted Hijri or Unix epoch.
+
 ## 0.1.4
 
 - Set the npm package homepage to the live Global Time — Islamic PWA.

@@ -1,14 +1,22 @@
 {
   "name": "hijri-gti",
-  "version": "0.1.4",
+  "version": "1.0.0",
   "description": "Dependency-free bidirectional conversion between tabular Hijri dates and Unix timestamps (milliseconds) for GTI.",
   "type": "module",
+  "sideEffects": false,
   "repository": {
     "type": "git",
     "url": "https://github.com/GazaliAhmad/hijri-gti.git"
   },
   "homepage": "https://hijri-gti.gazali.one/",
-  "exports": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
   "files": [
     "src"
   ],
